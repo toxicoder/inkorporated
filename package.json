@@ -23,7 +23,7 @@
   "devDependencies": {
     "eslint": "^10.14.0",
     "husky": "^9.1.7",
-    "prettier": "^3.10.0",
+    "prettier": "^3.10.1",
     "shellcheck": "^4.1.0"
   }
 }

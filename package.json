@@ -18,7 +18,7 @@
   "author": "Inkorporated Team",
   "license": "MIT",
   "dependencies": {
-    "brave-search": "^0.9.0"
+    "brave-search": "^1.0.1"
   },
   "devDependencies": {
     "eslint": "^10.14.0",
